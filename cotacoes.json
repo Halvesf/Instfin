@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-28T20:55:26Z",
+ "atualizado": "2026-12-29T03:48:23Z",
  "tickers": [
   "MXRF11"
  ],
  "ativos": {
   "MXRF11": {
-   "preco": 8.85,
-   "var": 0.57,
+   "preco": 8.83,
+   "var": 0.34,
    "fonte": "B3",
    "nome": "",
    "divs": [
